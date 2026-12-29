@@ -1,0 +1,24 @@
+# PDF-failid
+*.pdf
+
+# Arendus- ja abifailid
+.claude/
+tests/
+tools/
+cors-test.html
+tai_vaimse_tervise_dashboard.html
+
+# Vaatamiste loenduri halduskood
+.counter-admin-key*
+
+# Töödokumendid, skriptid ja toored väljavõtted
+TASKS.md
+TASKS-ARHIIV.md
+disain.md
+AI-ANALUUS.md
+ETAPP2-JUHIS.md
+TERVISEKASSA.md
+TURVAULEVAATUS.md
+scripts/
+data/tervisekassa/raw/
+js/tables/README-NAIDIS.js
